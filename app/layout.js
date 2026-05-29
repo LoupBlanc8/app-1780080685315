@@ -1,0 +1,1 @@
+import Head from 'next/head';import Navbar from '../components/Navbar';export default function Layout({ children }) {return (<><Head><title>Snake Game</title></Head><Navbar /><main>{children}</main></>);}

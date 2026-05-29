@@ -1,0 +1,1 @@
+# Snake GameA classic snake game built with Next.js, Tailwind CSS, Prisma, and Supabase.

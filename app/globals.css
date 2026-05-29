@@ -1,0 +1,1 @@
+.game-container {max-width: 400px; margin: 40px auto;}.game-board {display: grid; grid-template-columns: repeat(20, 20px); grid-template-rows: repeat(20, 20px); border: 1px solid black;}.snake {background-color: green;}.apple {background-color: red;}.game-info {text-align: center; margin-top: 20px;}

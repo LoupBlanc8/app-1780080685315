@@ -1,0 +1,1 @@
+{"name": "SnakeGame", "version": "1.0.0", "scripts": {"dev": "next dev", "build": "next build", "start": "next start"}, "dependencies": {"next": "latest", "tailwindcss": "latest", "prisma": "latest", "@prisma/client": "latest", "supabase": "latest"}}

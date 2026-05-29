@@ -1,0 +1,1 @@
+model User {id       String   @id @default(cuid())name     Stringemail    String   @uniquepassword String   @default("")games     Game[]}model Game {id       String   @id @default(cuid())score     Int     @default(0)user     User   @relation(fields: [id], references: [id])}
